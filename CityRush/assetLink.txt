@@ -1,0 +1,8 @@
+Το λίνκ για τα Asset του παιχνιδιού θα τα βρείτε στο λίνκ:
+ 
+https://drive.google.com/file/d/1QFJmJvT5121rY7vTGTXHJRBnjp5lmhvX/view?usp=drive_link 
+
+Θα πρέπει να βάλετε τον φάκελο assets μέσα στο bins για να τα βρεί ο κώδικας
+
+Σε περίπτωση που υπάρχει πρόβλημα και δεν τρέχει το πρόγραμμα παρακαλώ πολύ ενημερώστε με,
+webmail: p3230267@aueb.gr    email : mikemarakmike@gmail.com
