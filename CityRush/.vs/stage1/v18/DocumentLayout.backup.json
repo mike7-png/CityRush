@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_level.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|solutionrelative:stage1\\Base_level.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Third_Level.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|solutionrelative:stage1\\Third_Level.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Dragons.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|solutionrelative:stage1\\Dragons.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|solutionrelative:stage1\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|solutionrelative:stage1\\Base_Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_level.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{425854D2-EA84-4878-A8E7-A296DBE2CC20}|stage1\\stage1.vcxproj|solutionrelative:stage1\\Base_level.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,33 +26,57 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Base_level.cpp",
-              "DocumentMoniker": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_level.cpp",
-              "RelativeDocumentMoniker": "stage1\\Base_level.cpp",
-              "ToolTip": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_level.cpp*",
-              "RelativeToolTip": "stage1\\Base_level.cpp*",
-              "ViewState": "AgIAAJAAAAAAAAAAAAAAAKIAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Base_Enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_Enemy.cpp",
+              "RelativeDocumentMoniker": "stage1\\Base_Enemy.cpp",
+              "ToolTip": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_Enemy.cpp",
+              "RelativeToolTip": "stage1\\Base_Enemy.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-02-08T19:03:11.203Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T19:09:26.933Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Dragons.cpp",
-              "DocumentMoniker": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Dragons.cpp",
-              "RelativeDocumentMoniker": "stage1\\Dragons.cpp",
-              "ToolTip": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Dragons.cpp",
-              "RelativeToolTip": "stage1\\Dragons.cpp",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAAC0AAAASAAAAAAAAAA==",
+              "Title": "Enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Enemy.cpp",
+              "RelativeDocumentMoniker": "stage1\\Enemy.cpp",
+              "ToolTip": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Enemy.cpp",
+              "RelativeToolTip": "stage1\\Enemy.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-02-08T19:02:47.836Z",
+              "WhenOpened": "2026-02-08T19:07:13.112Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Third_Level.cpp",
+              "DocumentMoniker": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Third_Level.cpp",
+              "RelativeDocumentMoniker": "stage1\\Third_Level.cpp",
+              "ToolTip": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Third_Level.cpp*",
+              "RelativeToolTip": "stage1\\Third_Level.cpp*",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAALEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-08T19:06:01.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Base_level.cpp",
+              "DocumentMoniker": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_level.cpp",
+              "RelativeDocumentMoniker": "stage1\\Base_level.cpp",
+              "ToolTip": "C:\\Users\\cosma\\Desktop\\CityRush\\CityRush\\stage1\\Base_level.cpp",
+              "RelativeToolTip": "stage1\\Base_level.cpp",
+              "ViewState": "AgIAAO4BAAAAAAAAAAAIwAYCAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-08T19:03:11.203Z"
             }
           ]
         }

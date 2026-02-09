@@ -177,7 +177,7 @@ void  Third_Level::init() {
     }
 
     drakes.emplace_back(2.0f, 6.8f, 1.0f, 1.0f, "Dragon1.png");
-    drakes.emplace_back(9.1f, 2.2f, 1.0f, 1.0f, "Dragon1.png");
+    //drakes.emplace_back(9.1f, 2.2f, 1.0f, 1.0f, "Dragon1.png");
     drakes.emplace_back(5.0f, 3.9f, 1.0f, 1.0f, "Dragon1.png");
     drakes.emplace_back(3.5, 6.7f, 1.0f, 1.0f,  "Dragon1.png");
     for (int i = 0; i < drakes.size(); i++) {
