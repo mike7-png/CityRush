@@ -22,6 +22,7 @@ Your main objective is to collect a total of **€1000** across all cities and s
   - **Dragons**
   - **Ninjas**
 - If a dragon or a ninja hits you, you lose **1 life**.
+- You lose **1 life** from fall damage landing to the ground. There is no fall damage landing to the boxes.
 - If you eat **3 times**, you gain **+1 extra life**.
 - You win after crossing all three cities and collecting **€1000** in total.
 
