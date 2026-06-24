@@ -33,10 +33,15 @@ Your main objective is to collect a total of **€1000** across all cities and s
 - **A**: Move Left  
 - **D**: Move Right  
 
+---
 
-<img width="669" height="674" alt="image" src="https://github.com/user-attachments/assets/9a159f13-70d8-4461-8071-646e4690a2a1" />
-<img width="669" height="669" alt="image" src="https://github.com/user-attachments/assets/2b43aaed-50fd-4f39-a416-dd850a53a26b" />
-<img width="671" height="669" alt="image" src="https://github.com/user-attachments/assets/be132ada-cdaf-4af0-8a47-9a0eb12fcac2" />
-<img width="672" height="672" alt="image" src="https://github.com/user-attachments/assets/cef003fd-ebde-45f7-a9e2-224c5d710dab" />
-<img width="669" height="667" alt="image" src="https://github.com/user-attachments/assets/24e2cd7f-6ebd-4aad-b293-29316e44d5ab" />
+## In-Game Screenshots
+
+### Main Menu & Character Selection
+![Main Menu](https://github.com/user-attachments/assets/9a159f13-70d8-4461-8071-646e4690a2a1) ![Character Selection](https://github.com/user-attachments/assets/2b43aaed-50fd-4f39-a416-dd850a53a26b)
+
+---
+
+### The Three Cities
+![Paris](https://github.com/user-attachments/assets/be132ada-cdaf-4af0-8a47-9a0eb12fcac2) ![London](https://github.com/user-attachments/assets/cef003fd-ebde-45f7-a9e2-224c5d710dab) ![New York](https://github.com/user-attachments/assets/24e2cd7f-6ebd-4aad-b293-29316e44d5ab)
 
