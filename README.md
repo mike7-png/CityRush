@@ -37,7 +37,7 @@ Your main objective is to collect a total of **€1000** across all cities and s
 
 ## File Structure
 The executable code is located on CityRush/stage1.
-The rest folders contain different utilities from the library.
+The rest folders contain different utilities from the library and assets used for the implementation of the UI of the game.
 
 ---
 
