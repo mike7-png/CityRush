@@ -1,7 +1,7 @@
 # 2D Adventure Game (C++)
 
 ## Description
-This is a simple 2D game developed in **C++** using SGG Library of AUEB, where the player chooses a character at the start and must travel through **three cities** to win.
+This is a simple 2D game developed in **C++** using [SGG Library](https://github.com/cgaueb/sgg) of AUEB, where the player chooses a character at the start and must travel through **three cities** to win.
 
 Available characters:
 - **Golem**
